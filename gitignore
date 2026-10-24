@@ -1,0 +1,5 @@
+node_modules/
+socialfeed.db
+socialfeed.db-shm
+socialfeed.db-wal
+.env
