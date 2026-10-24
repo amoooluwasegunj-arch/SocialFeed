@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple social feed application">
+  <title>SocialFeed | Connect with friends</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand">Social<span>Feed</span></a>
+
+    <div class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search"
+             placeholder="Search posts..."
+             aria-label="Search posts">
+    </div>
+
+    <div class="top-actions">
+      <span class="online-label">● Community</span>
+      <div class="avatar">J</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <a class="nav-link active" href="#feed">⌂ &nbsp; News Feed</a>
+      <a class="nav-link" href="#createPost">＋ &nbsp; Create Post</a>
+      <a class="nav-link" href="#stories">◉ &nbsp; Stories</a>
+
+      <div class="sidebar-note">
+        <h3>Your community</h3>
+        <p>Share your thoughts, discover ideas, and connect with people.</p>
+      </div>
+    </aside>
+
+    <main class="main-content" id="feed">
+
+      <section class="welcome">
+        <p class="eyebrow">YOUR COMMUNITY, YOUR SPACE</p>
+        <h1>Good things start with a connection.</h1>
+        <p>See what's happening and share something with everyone.</p>
+      </section>
+
+      <section class="stories-section" id="stories">
+        <h2>Community stories</h2>
+        <div class="stories">
+          <div class="story story-one">
+            <span>＋</span>
+            <strong>Your story</strong>
+          </div>
+          <div class="story story-two">
+            <span>☀</span>
+            <strong>Good vibes</strong>
+          </div>
+          <div class="story story-three">
+            <span>✦</span>
+            <strong>Creativity</strong>
+          </div>
+          <div class="story story-four">
+            <span>♡</span>
+            <strong>Community</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="composer card" id="createPost">
+        <div class="composer-heading">
+          <div class="avatar">J</div>
+          <div>
+            <h2>Create a post</h2>
+            <p>Share something with your community.</p>
+          </div>
+        </div>
+
+        <form id="postForm">
+          <label class="sr-only" for="postText">Your post</label>
+          <textarea id="postText"
+                    placeholder="What is on your mind?"
+                    maxlength="2000"
+                    rows="4"></textarea>
+
+          <label for="imageUrl" class="field-label">
+            Image URL (optional)
+          </label>
+          <input id="imageUrl" type="url"
+                 placeholder="https://example.com/image.jpg">
+
+          <div class="composer-footer">
+            <span id="characterCount">0 / 2000</span>
+            <button type="submit" class="primary-button">
+              Publish post
+            </button>
+          </div>
+          <p id="postMessage" class="message" role="status"></p>
+        </form>
+      </section>
+
+      <section class="feed-section">
+        <div class="feed-heading">
+          <div>
+            <h2>News Feed</h2>
+            <p>Recent community posts</p>
+          </div>
+          <button id="refreshButton" class="secondary-button" type="button">
+            ↻ Refresh
+          </button>
+        </div>
+
+        <p id="feedMessage" class="message" role="status">
+          Loading posts...
+        </p>
+        <div id="postsContainer"></div>
+      </section>
+
+    </main>
+
+    <aside class="right-sidebar">
+      <section class="card side-card">
+        <h2>About SocialFeed</h2>
+        <p>A place to share ideas, join conversations, and keep in touch.</p>
+        <div class="stat-row">
+          <span>Community posts</span>
+          <strong id="postCount">0</strong>
+        </div>
+      </section>
+
+      <section class="card side-card">
+        <h2>Community guidelines</h2>
+        <ul>
+          <li>Be respectful.</li>
+          <li>Share helpful ideas.</li>
+          <li>Keep conversations friendly.</li>
+        </ul>
+      </section>
+
+      <p class="copyright">SocialFeed · Your community space</p>
+    </aside>
+
+  </div>
+
+</body>
+</html>
