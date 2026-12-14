@@ -7,9 +7,6 @@ const dbPath = process.env.DB_PATH ||
 
 const db = new Database(dbPath);
 
-// Create the database file
-const db = new Database("socialfeed.db");
-
 // Prepare the database
 db.pragma("journal_mode = WAL");
 db.pragma("foreign_keys = ON");
