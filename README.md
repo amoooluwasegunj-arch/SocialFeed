@@ -9,6 +9,14 @@ SocialFeed is a web-based social feed application developed by John Amoo. It pro
 
 The project demonstrates front-end development and back-end development using HTML5, CSS3, JavaScript, and Node.js.
 
+
+## Screenshots
+
+### SocialFeed Homepage
+
+![SocialFeed Homepage](screenshots/socialfeed-home.png)
+
+
 ## Features
 
 - Create and publish text posts.
